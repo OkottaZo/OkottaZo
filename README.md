@@ -7,18 +7,8 @@
 <h3 align="center">Cybersecurity Student @ EMSI | Data & AI Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF2D2D&center=true&vCenter=true&width=800&lines=Cybersecurity+Student+%40+EMSI;Data+%26+AI+Enthusiast;Red+Team+Mindset%2C+Curious+Builder;Always+Learning+New+Things" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF2D2D&center=true&vCenter=true&width=800&lines=Cybersecurity+Student+%40+EMSI;Data+%26+AI+Enthusiast" alt="Typing SVG">
 </p>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 4th-year student at **EMSI**, focused on Computer Networks & Cybersecurity.
-- 🔐 Passionate about cybersecurity — I like understanding how systems work and how to secure them.
-- 🤖 Also exploring **Data & AI**, building a broader tech foundation along the way.
-- 📜 I’ve completed the **IBM Data Science Professional** and **Google Cybersecurity** certificates on Coursera, which helped shape my skills and interests.
-- 🚀 Always learning, experimenting, and leveling up one challenge at a time.
 
 ---
 
@@ -26,20 +16,25 @@
 
 ### 💻 Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash,java,js&theme=dark" alt="Languages">
+  <img src="https://skillicons.dev/icons?i=python,c,rust,bash,java,js&theme=dark" alt="Languages">
 </p>
 
+### 🗄️ Databases
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=FF2D2D" alt="SQL">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white" alt="Cassandra">
 </p>
 
 ### 🔐 Cybersecurity & Networking
 <p align="center">
-  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FF2D2D" alt="Linux">
-  <img src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=FF2D2D" alt="Wireshark">
-  <img src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logoColor=FF2D2D" alt="Nmap">
-  <img src="https://img.shields.io/badge/Splunk%20(SIEM)-0D1117?style=for-the-badge&logo=splunk&logoColor=FF2D2D" alt="Splunk">
-  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-0D1117?style=for-the-badge&logo=cisco&logoColor=FF2D2D" alt="Cisco Packet Tracer">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logoColor=white" alt="Nmap">
+  <img src="https://img.shields.io/badge/Splunk-65A637?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk">
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer">
 </p>
 
 <p align="center">
@@ -48,14 +43,9 @@
 
 ### 🤖 Data & AI
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=FF2D2D" alt="Pandas">
-  <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=FF2D2D" alt="NumPy">
-  <img src="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=FF2D2D" alt="Scikit-learn">
-  <img src="https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge&logoColor=FF2D2D" alt="Matplotlib">
-  <img src="https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=FF2D2D" alt="Jupyter">
-</p>
-
-### ⚙️ Tools & Platforms
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker&theme=dark" alt="Tools and platforms">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
 </p>
