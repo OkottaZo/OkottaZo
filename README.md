@@ -2,7 +2,7 @@
   <img src="okottazo_drills_glitch_banner.gif" width="100%" alt="OkottaZo banner">
 </p>
 
-<h1 align="center">Hi, I'm OkottaZo 👋</h1>
+<h1 align="center">Hi, I'm OkottaZo </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=1000&color=FF2D2D&center=true&vCenter=true&width=900&lines=Cybersecurity+Student+%40+EMSI;Data+%26+AI+Enthusiast" alt="Typing SVG">
