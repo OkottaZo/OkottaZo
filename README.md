@@ -4,15 +4,13 @@
 
 <h1 align="center">Hi, I'm OkottaZo 👋</h1>
 
-<h3 align="center">Cybersecurity Student @ EMSI | Data & AI Enthusiast</h3>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=1000&color=FF2D2D&center=true&vCenter=true&width=900&lines=Cybersecurity+Student+%40+EMSI;Data+%26+AI+Enthusiast" alt="Typing SVG">
 </p>
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### 💻 Languages
 <p align="center">
@@ -42,7 +40,7 @@
   <code>TCP/IP</code> • <code>DNS / DHCP</code> • <code>Network Security</code> • <code>NIST Fundamentals</code>
 </p>
 
-### 🤖 Data & AI
+### 📊 Data & AI
 <p align="center">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
