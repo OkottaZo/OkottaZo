@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="okottazo_drills_glitch_banner.gif" width="100%" alt="OkottaZo banner">
+  <img src="meadows_terminal_unlock.gif" width="100%" alt="OkottaZo banner">
 </p>
 
 <h1 align="center">Hi, I'm OkottaZo </h1>
